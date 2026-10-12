@@ -36,10 +36,14 @@ describe("render", () => {
 
   test("home shows the announcement line only when the config has one", () => {
     expect(renderHome(site, timeline)).not.toContain("class=\"announce\"");
-    const withIt: Site = { ...site, config: { ...site.config, announcement: { at: "2026-10-12T09:45:00Z", label: "Monday, October 12", url: "https://example.test/when" } } };
+    const withIt: Site = { ...site, config: { ...site.config, announcement: { at: "2099-10-12T09:45:00Z", label: "Monday, October 12", url: "https://example.test/when" } } };
     const html = renderHome(withIt, timeline);
-    expect(html).toContain("class=\"announce\" data-at=\"2026-10-12T09:45:00Z\"");
-    expect(html).toContain("<a href=\"https://example.test/when\">Monday, October 12</a>");
+    expect(html).toContain("class=\"announce\" data-at=\"2099-10-12T09:45:00Z\"");
+    expect(html).toContain("The prize is announced <a href=\"https://example.test/when\">Monday, October 12</a><span class=\"countdown\">");
+    const past: Site = { ...site, config: { ...site.config, announcement: { at: "2020-10-12T09:45:00Z", label: "Monday, October 12, to Alice" } } };
+    const gone = renderHome(past, timeline);
+    expect(gone).toContain("The prize was announced Monday, October 12, to Alice.");
+    expect(gone).not.toContain("countdown");
   });
 
   test("update page has prose and observation sentences [M2]", () => {

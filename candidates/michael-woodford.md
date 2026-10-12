@@ -11,3 +11,5 @@ theme: monetary
 **The case against.** Bernanke, Diamond and Dybvig in 2022 already touched monetary economics, and the committee rarely returns to a field within five years. The New Keynesian model also took a public beating after 2021, when its inflation forecasts failed, and the committee reads the newspapers.
 
 **The KmikeyM angle.** Woodford's insight is that a system is steered by managing what people expect it to do, not by the lever itself. That is a fair description of how KmikeyM votes actually move behavior: the announcement does most of the work before the shares trade.
+
+**The result.** Won the 2026 prize on October 12, shared with Robert E. Hall, "for microeconomic foundations of macroeconomic stabilisation." He was third in the Power Rankings on the final board, named by Clarivate and priced third on Polymarket, never listed on Kalshi. [The scorecard](/updates/2026-10-12-hall-and-woodford/).

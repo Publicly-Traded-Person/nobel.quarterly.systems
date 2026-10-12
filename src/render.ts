@@ -197,6 +197,7 @@ function announcementLine(site: Site): string {
   const a = site.config.announcement;
   if (!a) return "";
   const when = a.url ? `<a href="${esc(a.url)}">${esc(a.label)}</a>` : esc(a.label);
+  if (Date.parse(a.at) <= Date.now()) return `<p class="announce" data-at="${esc(a.at)}">The prize was announced ${when}.</p>`;
   return `<p class="announce" data-at="${esc(a.at)}">The prize is announced ${when}<span class="countdown"></span>.</p>
 <script>(function(){var p=document.querySelector(".announce");if(!p)return;var at=Date.parse(p.getAttribute("data-at"));var c=p.querySelector(".countdown");function tick(){var ms=at-Date.now();if(ms<=0){c.textContent=", and the announcement has been made";return;}var h=Math.floor(ms/36e5),d=Math.floor(h/24);h-=d*24;c.textContent=", in "+(d?d+(d===1?" day ":" days "):"")+h+(h===1?" hour":" hours");}tick();setInterval(tick,6e4);})();</script>`;
 }

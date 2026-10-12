@@ -15,3 +15,5 @@ photo_credit: Bellhorn89, CC0, via Wikimedia Commons
 **The case against.** Born in 1943, and macro's turn came in 2022 with Bernanke, Diamond, and Dybvig. His work spans too many topics for a tidy citation.
 
 **The KmikeyM angle.** Hall's consumption result says people smooth spending against expected lifetime income, which is what a shareholder-managed person does when the market sets his budget.
+
+**The result.** Won the 2026 prize on October 12, shared with Michael Woodford, "for microeconomic foundations of macroeconomic stabilisation." No forecaster or market on our board named him this year; he sat forty-fifth, on his 2017 Clarivate citation alone. [The scorecard](/updates/2026-10-12-hall-and-woodford/).
