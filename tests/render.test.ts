@@ -34,6 +34,15 @@ describe("render", () => {
     expect(html).toContain("Alice makes the list.");
   });
 
+  test("after the prize, home keeps the announcement-day board even when a later update exists", () => {
+    // Fixture updates are Sep 17 and Oct 1; a prize on Sep 20 makes Sep 17 the final board.
+    const after: Site = { ...site, config: { ...site.config, announcement: { at: "2026-09-20T09:45:00Z", label: "Sunday, September 20" } } };
+    const html = renderHome(after, timeline);
+    expect(html).toContain(`As of <a href="/updates/2026-09-17-first/">`);
+    expect(html).toContain(`<a href="/updates/2026-09-17-first/">the result update</a>`);
+    expect(html).not.toContain(`As of <a href="/updates/2026-10-01-second/">`);
+  });
+
   test("home shows the announcement line only when the config has one", () => {
     expect(renderHome(site, timeline)).not.toContain("class=\"announce\"");
     const withIt: Site = { ...site, config: { ...site.config, announcement: { at: "2099-10-12T09:45:00Z", label: "Monday, October 12", url: "https://example.test/when" } } };
