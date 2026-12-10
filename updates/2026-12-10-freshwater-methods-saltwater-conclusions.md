@@ -1,7 +1,7 @@
 ---
 title: "Freshwater methods, saltwater conclusions: Hall, Woodford, and what our board got wrong"
 date: 2026-12-10
-summary: "Robert Hall and Michael Woodford receive the 2026 prize in Stockholm today. Hall could not be there for Tuesday's lectures, so his wife and co-author, Susan Woodward, gave his. One of its slides named a limit of the policy most tied to Woodford, and Woodford, speaking second, agreed and showed his fix. Here is what each of them won for, where our board went wrong, and dates for everything we still owe."
+summary: "Robert Hall and Michael Woodford receive the 2026 prize in Stockholm today, Hall in absentia. Hall could not be there for Tuesday's lectures, so his wife and co-author, Susan Woodward, gave his. One of its slides named a limit of the policy most tied to Woodford, and Woodford, speaking second, agreed and showed his fix. Here is what each of them won for, where our board went wrong, and dates for everything we still owe."
 observations: []
 ---
 On October 12 our board had [Robert Hall](/candidates/robert-hall/) forty-fifth. Today he and [Michael Woodford](/candidates/michael-woodford/) receive the 2026 prize in Stockholm, which the prize committee described on Tuesday as "a city built where fresh water meets salt." That was the theme of the week. At Tuesday's lectures the committee said Hall "cannot be with us today," and his wife and co-author, the economist Susan Woodward, gave his lecture for him. He missed today's ceremony too; the German news agency dpa [reported](https://www.yahoo.com/news/world/articles/nobel-prizes-awarded-author-scientists-174823701.html) that he was unable to attend in person.
