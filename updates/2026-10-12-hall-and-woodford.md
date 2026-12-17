@@ -372,3 +372,5 @@ The weights are editorial and public, and the point of grading is to change them
 </aside>
 
 HSE and Tomas Bata grade themselves when they publish their tallies, in an update this week. Then the deep dive on the laureates, and the full-season [replay](/replay/), which now has an ending.
+
+*Correction, December 17, 2026: under "Would a bet have paid?" we wrote that no spread paid on any market in the other five prizes. Spreads paid in two, Medicine and Literature, both on Kalshi. [See the table](/updates/2026-12-17-six-prizes-against-their-markets/).*
